@@ -54,7 +54,7 @@ pip install pandas numpy matplotlib seaborn jupyter
    git clone [https://github.com/Rochisha23/Credit-EDA.git](https://github.com/Rochisha23/Credit-EDA.git)
    cd Credit-EDA
    ```
-2. Ensure the dataset is placed in the `archive/` directory as `archive/application_train.csv`.
+2. Download the dataset (`application_train.csv`) from the [Home Credit Default Risk dataset on Kaggle](https://www.kaggle.com/c/home-credit-default-risk/data) and place it inside an `archive/` folder (`archive/application_train.csv`).
 3. Launch Jupyter Notebook and open `Credit_EDA.ipynb`:
    ```bash
    jupyter notebook
