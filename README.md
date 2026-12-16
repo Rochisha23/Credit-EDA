@@ -45,3 +45,28 @@ This project performs an in-depth Exploratory Data Analysis (EDA) on the **Home 
 Install the required Python libraries:
 ```bash
 pip install pandas numpy matplotlib seaborn jupyter
+
+```
+
+### Running the Analysis
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/Rochisha23/Credit-EDA.git](https://github.com/Rochisha23/Credit-EDA.git)
+   cd Credit-EDA
+   ```
+2. Ensure the dataset is placed in the `archive/` directory as `archive/application_train.csv`.
+3. Launch Jupyter Notebook and open `Credit_EDA.ipynb`:
+   ```bash
+   jupyter notebook
+   ```
+
+---
+
+## Author
+**Bojja Modha Venkata Rochisha**
+
+
+
+
+
+
